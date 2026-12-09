@@ -33,6 +33,8 @@ There aren't many job posts usually, but the jobs tend to be of higher quality.
 
 * [landing.jobs](https://landing.jobs/jobs?page=1&remote=true)*
 
+* [CareerBoom](https://careerboom.ai) - AI job search workspace with global remote job discovery, match scoring, ATS resume/cover letter builder, application tracker, and Auto Apply.
+
 * [nofluffjobs](https://nofluffjobs.com/#/criteria=remote=100)*
 
 * [peopleperhour](https://www.peopleperhour.com)*
