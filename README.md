@@ -41,6 +41,8 @@ There aren't many job posts usually, but the jobs tend to be of higher quality.
 
 * [CodeMentor.io](https://www.codementor.io) - Must be approved after registering. Can mentor people or solve small coding problems by clients.
 
+* [Jobicy](https://jobicy.com) - Remote jobs with salary ranges and filters; free no-key API and MCP server.
+
 #### Medium tier (Lacks one or more features I want)
 
 * [indeed](https://www.indeed.com) - As above, must use the search function with something like "Remote Web Developer", not very efficient.
